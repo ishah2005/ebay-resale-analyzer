@@ -6,7 +6,7 @@ The analysis flags offers priced at least 15% below the median delivered price o
 
 ## View the results
 
-Download and extract the repository ZIP. Open Dashboard.html in a browser. It starts with the review list. Choose All decisions to see every observation. See [Report.pdf](Report.pdf) for the evaluation and limitations.
+Download and extract the repository ZIP. Open Dashboard.html in a browser. It starts with the review list. Choose All decisions to see every observation.
 
 ## Reproduce the results
 
